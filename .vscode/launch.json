@@ -1,0 +1,20 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Workshop Asset Manager · Práctica",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/iniciar.py",
+      "console": "integratedTerminal",
+      "args": ["--demo"]
+    },
+    {
+      "name": "Workshop Asset Manager · Operación real",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/iniciar.py",
+      "console": "integratedTerminal"
+    }
+  ]
+}

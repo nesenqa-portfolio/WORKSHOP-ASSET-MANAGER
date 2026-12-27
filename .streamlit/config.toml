@@ -1,0 +1,10 @@
+[server]
+address = "127.0.0.1"
+port = 8622
+fileWatcherType = "none"
+[browser]
+gatherUsageStats = false
+serverAddress = "127.0.0.1"
+[theme]
+base = "light"
+primaryColor = "#095ACC"

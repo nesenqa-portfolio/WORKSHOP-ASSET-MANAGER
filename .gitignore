@@ -1,0 +1,16 @@
+.venv/
+data/
+practica/
+__pycache__/
+*.db*
+*.log
+
+.env
+.env.*
+*.xlsx
+*.csv
+*.log
+*.sqlite*
+*.pyc
+.pytest_cache/
+.coverage
